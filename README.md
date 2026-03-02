@@ -1,0 +1,2 @@
+# paoo-photobooth
+photobooth
